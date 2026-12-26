@@ -1,0 +1,13 @@
+{
+  "name": "essay-builder",
+  "version": "1.0.0",
+  "description": "EssayBuilder — interactive essay structure builder with progress tracking (0-deps vanilla JS)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "author": "user",
+  "license": "MIT",
+  "keywords": ["essay", "writing", "study", "vanilla"]
+}

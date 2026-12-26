@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="EssayBuilder — xây dựng bài luận có cấu trúc: intro → thesis → body → conclusion.">
+<title>EssayBuilder — Xây dựng bài luận</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">✍️</div>
+    <div class="brand-text">
+      <div class="brand-name">EssayBuilder <span class="badge-ver">v1.0</span></div>
+      <div class="tagline">Xây dựng bài luận có cấu trúc — mục tiêu, tự động đếm chữ</div>
+    </div>
+  </div>
+  <div class="actions">
+    <div class="chip" id="chipQuality">—% hoàn thành</div>
+  </div>
+</header>
+
+<section id="screenTypes" class="screen" aria-label="Chọn kiểu bài">
+  <h2 class="screen-title">Chọn kiểu bài luận</h2>
+  <div class="type-grid" id="typeGrid"></div>
+</section>
+
+<section id="screenEditor" class="screen hidden" aria-label="Soạn bài">
+  <div class="editor-head">
+    <button class="btn btn-ghost" id="btnBack">← Kiểu bài</button>
+    <input type="text" id="essayTitle" class="essay-title-input" placeholder="Tiêu đề bài luận..." aria-label="Tiêu đề">
+  </div>
+
+  <div class="progress-row">
+    <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+    <div class="progress-stats" id="progressStats">0 / 350 từ</div>
+  </div>
+
+  <div class="sections" id="sectionsList"></div>
+
+  <div class="editor-actions">
+    <button class="btn btn-primary" id="btnExport">⬇️ Xuất Markdown</button>
+    <button class="btn btn-ghost" id="btnReset">🔄 Làm mới</button>
+    <button class="btn btn-ghost" id="btnSave">💾 Lưu lại</button>
+  </div>
+</section>
+
+<footer class="footer">
+  EssayBuilder v1.0 · lưu localStorage · <span class="kbd">Ctrl/⌘+S</span> lưu · <span class="kbd">Esc</span> thoát
+</footer>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
